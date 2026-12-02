@@ -667,12 +667,19 @@ DO NOT DELETE IT.
           <p style="color: white; font-weight: 700; margin-bottom: 12px;">✓ In Scope</p>
           <div class="scope-container">
             <span class="scope-tag"><i class="fas fa-globe"></i> https://zishanhack.com</span>
-            <span class="scope-tag"><i class="fas fa-globe"></i> *.zishanhack.com</span>
-            <span class="scope-tag"><i class="fas fa-code"></i> api.zishanhack.com</span>
+            <span class="scope-tag"><i class="fas fa-code"></i> https://api.zishanhack.com</span>
           </div>
-          
+
+          <p style="color: var(--gray); font-size: 0.9rem; margin-top: 16px;">
+            Scope is limited to these two hosts. Findings on any other subdomain are in scope
+            <strong style="color: white;">only if the issue is critical and directly affects
+            zishanhack.com or api.zishanhack.com</strong>. All other findings on other
+            subdomains are out of scope.
+          </p>
+
           <p style="color: white; font-weight: 700; margin: 28px 0 12px;">✗ Out of Scope</p>
           <ul class="policy-list">
+            <li class="out-of-scope"><i class="fas fa-times-circle"></i> All other subdomains — unless the issue is critical and directly affects zishanhack.com or api.zishanhack.com</li>
             <li class="out-of-scope"><i class="fas fa-times-circle"></i> Any type of automation (including automated scanning, automated attacks, AI-assisted scanning, or scanning with AI in any form) is strictly prohibited and not permitted.</li>
             <li class="out-of-scope"><i class="fas fa-times-circle"></i> Denial of Service (DoS/DDoS) attacks</li>
             <li class="out-of-scope"><i class="fas fa-times-circle"></i> Social engineering or phishing</li>
@@ -902,7 +909,7 @@ DO NOT DELETE IT.
           </div>
 
           <p style="color: var(--gray); font-size: 0.9rem; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
-            <i class="fas fa-shield"></i> Hall of Fame inclusion requires: valid non-duplicate vulnerability, full policy compliance, and no premature disclosure.
+            <i class="fas fa-shield"></i> Hall of Fame inclusion requires: valid non-duplicate vulnerability, full policy compliance, and no premature disclosure. Reports for other subdomains are welcome, but are not eligible for Hall of Fame recognition unless the issue is critical and directly affects zishanhack.com or api.zishanhack.com.
           </p>
         </div>
       </div>
